@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Divya Panchang</string>
+    <string name="notification_channel_daily_name">Daily Panchang</string>
+    <string name="notification_channel_daily_desc">Daily tithi, nakshatra, sunrise and auspicious timings</string>
+    <string name="notification_channel_vrat_name">Ekadashi, Pradosh &amp; Festivals</string>
+    <string name="notification_channel_vrat_desc">Reminders for Ekadashi, Pradosh, Chhath Puja and user-defined vrats</string>
+    <string name="notification_channel_bbhagti_name">BBHAGTI New Videos</string>
+    <string name="notification_channel_bbhagti_desc">Alerts when a new bhajan, aarti, chalisa, or short is uploaded on @bbhagti</string>
+</resources>

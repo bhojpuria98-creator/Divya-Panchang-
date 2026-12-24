@@ -1,0 +1,6 @@
+{
+  "name": "Divya Panchang",
+  "description": "Offline-first Vedic Panchang, 2027 Hindu Calendar, Kundli, Muhurat, Mantra & BBHAGTI Bhakti Zone for Motihari, Bihar, Maithil and Tirhut traditions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
